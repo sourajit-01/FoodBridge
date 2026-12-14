@@ -9,7 +9,7 @@
 *Connecting surplus food with communities that need it.*
 
 [![Download APK](https://img.shields.io/badge/Download-APK-15803D?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sourajit-01/FoodBridge/releases/download/v1.0.0/FoodBridge.apk)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-7C3AED?style=for-the-badge)](https://github.com/sourajit-01/FoodBridge/releases)
+[![Version](https://img.shields.io/badge/Version-v1.0.0-2563EB?style=for-the-badge)](https://github.com/sourajit-01/FoodBridge/releases)
 ![Android](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
@@ -69,11 +69,11 @@ FoodBridge is a coordination tool, not a food-safety certification service. Live
 
 </div>
 
-1. Download `FoodBridge.apk` from the v1.0.0 release once published.
+1. Download `FoodBridge.apk` (90.47 MB) from the v1.0.0 release.
 2. Open it on a compatible Android device and allow installation from that source if prompted.
 3. Sign in, register or select **Explore demo** to try the local demonstration.
 
-Download buttons target the planned release asset. They will become usable once it is uploaded. The APK must be signed and tested before distribution.
+The APK is available as a testing pre-release for Android 7.0 (API 24) and above. Connected features require their configured backend services.
 
 ## 📸 App previews
 
@@ -168,9 +168,10 @@ See [security](SECURITY.md), [API and database](docs/api.md), [Firebase setup](F
 
 | Item | Details |
 | --- | --- |
-| Planned GitHub tag | v1.0.0 |
+| GitHub release | [v1.0.0](https://github.com/sourajit-01/FoodBridge/releases/tag/v1.0.0) |
 | Current app version in source | 0.1.0+1 |
-| APK | FoodBridge.apk |
+| APK | [FoodBridge.apk](https://github.com/sourajit-01/FoodBridge/releases/download/v1.0.0/FoodBridge.apk) |
+| APK size | 90.47 MB |
 | Platform | Android API 24+ |
 | Distribution | Testing pre-release |
 
