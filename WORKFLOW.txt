@@ -1,0 +1,9 @@
+Launch FoodBridge, finish onboarding and sign in with configured Supabase, or
+use the clearly labeled, isolated demo. Set up a user role. Verified receivers
+and administrator roles are authorized by the operator, not the client.
+Donors provide food, ingredients, allergens, handling and pickup disclosures.
+Receivers request food, and assigned volunteers verify pickup and delivery with
+handoff codes. The receiver confirms receipt, updating the activity and impact.
+Local drafts and some lists work offline. Publishing, claims, chat, location
+updates, handoff verification and AI depend on the corresponding service.
+FoodBridge and the assistant never certify food as safe.

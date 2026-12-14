@@ -1,0 +1,23 @@
+FOODBRIDGE / ANDROID STUDIO OR VS CODE
+1. Extract and open FoodBridge, the folder containing pubspec.yaml.
+2. Install compatible Flutter 3.50 / Dart 3.14, JDK and Android SDK. Configure
+   the Flutter SDK in Android Studio or install Flutter and Dart support in VS Code.
+3. Run: flutter doctor -v
+        flutter pub get --enforce-lockfile
+        flutter devices
+4. On a phone, enable Android Developer options and USB debugging, connect
+   the cable and authorize your computer. Or select an Android emulator.
+5. Use Android Studio Run or run: flutter run
+   Choose Sign in or register for the connected FoodBridge project.
+   Choose Explore demo for sample listings stored on this device.
+6. To use a different Supabase project, copy config.example.json to
+   config.local.json and follow docs/deployment.md for that project's setup.
+   Run: flutter run --dart-define-from-file=config.local.json
+7. Debug APK: flutter build apk --debug
+   Set platform keys only if using Google Maps. No release APK is included.
+8. This Android source uses com.sourajit.foodbridge. It installs separately from
+   earlier org.foodbridge.foodbridge builds. The existing Supabase OAuth
+   callback scheme is unchanged. Old local app records are not migrated.
+9. See FIREBASE_SETUP.md for push, API_SETUP.md for external APIs, and
+   TEST_REPORT.md for verified and pending checks.
+Never include server credentials or signing files in the mobile source.

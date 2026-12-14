@@ -1,0 +1,41 @@
+project_id = "foodbridge"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+enabled = false
+
+[auth]
+enabled = true
+site_url = "org.foodbridge.foodbridge://auth-callback"
+additional_redirect_urls = ["org.foodbridge.foodbridge://auth-callback", "http://localhost:8080"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[functions.delete-account]
+verify_jwt = true
+
+[functions.send-notifications]
+verify_jwt = false
+
+[functions.delivery-route]
+verify_jwt = false
+
+[functions.sustainability]
+verify_jwt = false # The function verifies the access token using Supabase Auth.
+
+[functions.firebase-session]
+verify_jwt = true # The gateway checks the public anon JWT; the function independently verifies Firebase identity.
+

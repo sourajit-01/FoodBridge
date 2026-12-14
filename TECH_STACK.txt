@@ -1,0 +1,9 @@
+Flutter/Dart, Material 3 via material_ui, Manrope headings, Inter body type.
+Riverpod state and GoRouter navigation; managed feature folders under lib/features.
+Supabase Auth, PostgreSQL/PostGIS, RPCs, private Storage and Realtime preserve
+existing verified role workflows. Firebase supplies optional email sign-in and push.
+Drift provides local drafts, cached records and a pending bookmark outbox.
+Platform secure storage protects the Supabase session. Google Maps and Routes
+are optional, with a fallback overview. QR and one-time handoff codes verify
+deliveries, not login. Gemini learning prompts use an authenticated Edge Function.
+No fingerprint, face unlock, passkey or biometric permission is included.
